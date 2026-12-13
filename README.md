@@ -33,7 +33,8 @@ This project demonstrates how records are organized into blocks and how a buffer
 2. Clone or download this repository.
 3. Open a terminal in the project folder.
 4. Run:
-```
+
+```bash
 python main.py
 ```
 
